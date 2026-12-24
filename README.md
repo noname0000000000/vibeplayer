@@ -1,1 +1,2 @@
 олш
+Screenshot_20261224_003913_TrebEdit.jpg
